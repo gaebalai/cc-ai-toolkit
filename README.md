@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/gaebalai/cc-ai-toolkit)](https://github.com/gaebalai/cc-ai-toolkit/stargazers)
 
-## 概要
+## 개요
 
 CC AI Toolkit은 [Claude Code](https://docs.anthropic.com/en/docs/claude-code)를 활용한 개발 지원 툴킷입니다.
 
